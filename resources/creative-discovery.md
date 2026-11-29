@@ -1,6 +1,6 @@
 # Where to discover creative tools
 
-These sources cover different parts of the search. Start with Codrops for browser motion demos, STASH for production credits, Blender Extensions for installable tools, or the Coding Train showcase for editable sketches. The [source index](creative-discovery.csv) includes a real example for every source. Links and feed formats were checked on November 21, 2026.
+These sources cover different parts of the search. Start with Codrops for browser motion demos, STASH for production credits, Blender Extensions for installable tools, or the Coding Train showcase for editable sketches. The [source index](creative-discovery.csv) includes a real example for every source. Links and feed formats were checked on November 29, 2026.
 
 ## Feeds and machine-readable catalogs
 
@@ -13,6 +13,8 @@ These sources cover different parts of the search. Start with Codrops for browse
 | [Animation World Network: AnimationWorld](https://www.awn.com/animationworld) | [RSS](https://www.awn.com/animationworld/rss.xml) | Studio animation, stop motion and production interviews. |
 | [Blender Extensions](https://extensions.blender.org/add-ons/) | [JSON API](https://extensions.blender.org/api/v1/extensions/) | Request JSON with the HTTP header `Accept: application/json` to read add-on metadata. |
 | [Processing Contributions](https://github.com/processing/processing-contributions) | [YAML catalog](https://raw.githubusercontent.com/processing/processing-contributions/main/contributions.yaml) | Filter the publisher's contribution records by type, category and status. |
+
+| [Skills.sh Agent Skills Directory](https://www.skills.sh/) | [Trending skills API](https://www.skills.sh/api/v1/skills?view=trending&per_page=100) | Cross-agent skill leaderboard and search; detail pages expose a skill's files, install signal and available security audits. Sample: [Remotion Best Practices](https://www.skills.sh/remotion-dev/skills/remotion-best-practices). The API documentation describes Vercel OIDC authentication for programmatic clients. |
 
 ## Directories and showcases
 
@@ -27,6 +29,8 @@ These sources cover different parts of the search. Start with Codrops for browse
 | [Motionographer](https://motionographer.com/) | Motion studios, title sequences and production credits | [Example](https://motionographer.com/2026/10/21/the-flowers-look-back-teamlab-at-offf-barcelona-2026/) |
 | [CreativeApplications.Net](https://www.creativeapplications.net/) | Experimental audiovisual instruments and installations | [Example](https://www.creativeapplications.net/member/toneveld-a-growing-collection-of-browser-based-sound-machines/) |
 | [The Coding Train Passenger Showcase](https://thecodingtrain.com/showcase) | Community sketches you can inspect and remix | [Example](https://editor.p5js.org/camii06/sketches/jL6IvVK2U) |
+
+Use install counts as a discovery signal, not a quality score. The registry documents a duplicate flag and security-audit endpoint; verify the canonical GitHub repository, exact skill file, revision and license before cataloging. Confirm API access and authentication before scheduling polling.
 
 ## Find small projects and forks on GitHub
 
