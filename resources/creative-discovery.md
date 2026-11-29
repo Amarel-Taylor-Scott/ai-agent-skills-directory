@@ -13,7 +13,6 @@ These sources cover different parts of the search. Start with Codrops for browse
 | [Animation World Network: AnimationWorld](https://www.awn.com/animationworld) | [RSS](https://www.awn.com/animationworld/rss.xml) | Studio animation, stop motion and production interviews. |
 | [Blender Extensions](https://extensions.blender.org/add-ons/) | [JSON API](https://extensions.blender.org/api/v1/extensions/) | Request JSON with the HTTP header `Accept: application/json` to read add-on metadata. |
 | [Processing Contributions](https://github.com/processing/processing-contributions) | [YAML catalog](https://raw.githubusercontent.com/processing/processing-contributions/main/contributions.yaml) | Filter the publisher's contribution records by type, category and status. |
-
 | [Skills.sh Agent Skills Directory](https://www.skills.sh/) | [Trending skills API](https://www.skills.sh/api/v1/skills?view=trending&per_page=100) | Cross-agent skill leaderboard and search; detail pages expose a skill's files, install signal and available security audits. Sample: [Remotion Best Practices](https://www.skills.sh/remotion-dev/skills/remotion-best-practices). The API documentation describes Vercel OIDC authentication for programmatic clients. |
 
 ## Directories and showcases
