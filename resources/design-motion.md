@@ -27,6 +27,16 @@ Use the [searchable repository index](design-motion.csv) to find an agent skill 
 | A Figma design node | Components that fit an existing codebase | [Figma Design to Code](https://github.com/openai/plugins/blob/981b02c0c44058b595f3b4180002c3ae3c806d40/plugins/figma/skills/figma-design-to-code/SKILL.md) uses a Figma MCP connection and the project's component and token conventions. |
 | A transcript or picture-locked edit | A handoff to an editor or distributor | [StoryToolkitAI](https://github.com/octimot/StoryToolkitAI/blob/91ab42b11f509aa84bb3801a5a1ba31cf5cf74cb/README.md) builds a paper edit from transcript excerpts. [OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/f101411e11968d3255488f4aaccf041d965a2148/README.md) exchanges edit decisions and media references. [Netflix Photon](https://github.com/Netflix/photon/blob/76d6762737026a98bae6d73c01a4a5e7a53bf4a1/README.md) validates IMF delivery files. |
 
+
+### New discoveries — November 30, 2026
+
+| Creative task | Where to start | What to try |
+| --- | --- | --- |
+| Prepare typography and artwork for a pen plotter | [PlotterForge](https://github.com/AdrienLF/plotterforge/blob/35a287f03ca17d63a63be1773406d23471e8964b/README.md) and [VHS](https://github.com/utrost/VHS/blob/1dabbad575b08e9e6417ef34dcd731f7c2a6cd29/README.md) | Turn a portrait into layered hatching or TSP paths, then assemble a short handwritten note from captured glyph variants. PlotterForge requires Python 3.13 and optional SAM2/PyTorch setup; VHS is AGPL-3.0. |
+| Animate sprite-stacked and character-sheet cartoons | [Animated Sprite Stacks](https://github.com/loktar00/sprite-stack-animation/blob/db7b2bb10ddc41c0d5c9539015062a24c3b1ac30/skills/animated-sprite-stacks/SKILL.md) and [Sprite Stage](https://github.com/rizwanaabbas/sprite-stage/blob/f61ae60f3de840e0bffdbe468890cf09f6be2752/SKILL.md) | Build a walking pixel-art courier with planted feet and a seamless loop, or make a short original cartoon from character sheets and a premise-only reference video. Sprite Stage downloads PyTorch, OpenVoice and MeloTTS checkpoints; its published cost table was checked October 26, 2026. |
+| Author and verify procedural shaders | [Shader Art Coding](https://github.com/gokayfem/shader-skills/blob/2e3d0b30d9b588d727159cc7e21b4a0dce50bb3e/skills/shader-art-coding/SKILL.md) | Ask for an alpine valley with a winding river; search the verified GLSL library, bundle the shader and run the checker. Original code is MIT; follow CREDITS.md and do not assume third-party Shadertoy code is MIT. |
+| Validate a finished render and subtitle artifact | [vidlint](https://github.com/ai2922/vidlint/blob/219871459abb624984041186b6772f302038955b/skills/vidlint/SKILL.md) and [subtitle-skill](https://github.com/kajisho5/subtitle-skill/blob/61f575dd04ddce182a27661b93660ddd83751b7d/SKILL.md) | Run vidlint on an MP4 to catch frozen-picture-with-audio and flash risk; give subtitle-skill a typed cue document to validate, generate WebVTT and mux. vidlint requires Node 18+ and FFmpeg/ffprobe and is not yet published to npm; subtitle-skill requires upstream ffmpeg-skill for burn-in. |
+
 For project leads beyond this catalog, browse the [creative discovery sources and feeds](creative-discovery.md).
 
 ### Search from the CLI
