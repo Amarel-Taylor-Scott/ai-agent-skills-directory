@@ -1,6 +1,6 @@
 # Where to discover creative tools
 
-These sources cover different parts of the search. Start with Codrops for browser motion demos, STASH for production credits, Blender Extensions for installable tools, or the Coding Train showcase for editable sketches. The [source index](creative-discovery.csv) includes a real example for every source. Links and feed formats were checked on November 29, 2026.
+These sources cover different parts of the search. Start with Codrops for browser motion demos, STASH for production credits, Blender Extensions for installable tools, or the Coding Train showcase for editable sketches. The [source index](creative-discovery.csv) includes a real example for every source. Links and feed formats were checked on December 1, 2026.
 
 ## Feeds and machine-readable catalogs
 
@@ -28,6 +28,7 @@ These sources cover different parts of the search. Start with Codrops for browse
 | [Motionographer](https://motionographer.com/) | Motion studios, title sequences and production credits | [Example](https://motionographer.com/2026/10/21/the-flowers-look-back-teamlab-at-offf-barcelona-2026/) |
 | [CreativeApplications.Net](https://www.creativeapplications.net/) | Experimental audiovisual instruments and installations | [Example](https://www.creativeapplications.net/member/toneveld-a-growing-collection-of-browser-based-sound-machines/) |
 | [The Coding Train Passenger Showcase](https://thecodingtrain.com/showcase) | Community sketches you can inspect and remix | [Example](https://editor.p5js.org/camii06/sketches/jL6IvVK2U) |
+| [GitHub Awesome Copilot](https://github.com/github/awesome-copilot) | GitHub-maintained agent skills and plugins; inspect actual SKILL.md files and source revisions | [Caption QA skill](https://github.com/github/awesome-copilot/blob/c6c7ee0fccacd621aa968a4aa2a486caafe6e794/skills/caption-qa/SKILL.md) |
 
 Use install counts as a discovery signal, not a quality score. The registry documents a duplicate flag and security-audit endpoint; verify the canonical GitHub repository, exact skill file, revision and license before cataloging. Confirm API access and authentication before scheduling polling.
 
