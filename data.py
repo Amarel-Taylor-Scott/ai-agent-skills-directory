@@ -96,6 +96,11 @@ TOOLS: list[Tool] = [
          "https://www.salesforce.com/agentforce/", False, "Proprietary",
          note="Platform for building agents with reusable actions/skills.",
          tags=("enterprise", "actions")),
+    Tool("BulkPublish Social Media Content Skills", "BulkPublish", Category.platform_skills,
+         "https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills",
+         True, "MIT",
+         note="MIT-licensed skills that call the hosted BulkPublish API and MCP server to adapt, schedule, and publish posts on 15 social networks; a BulkPublish account is required, and BulkPublish's paid plans, pricing, and terms apply.",
+         tags=("social-media", "marketing", "mcp", "api")),
 
     # --- Skill / agent marketplaces ---
     Tool("Poe", "Quora", Category.marketplace,
