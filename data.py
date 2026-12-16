@@ -102,6 +102,11 @@ TOOLS: list[Tool] = [
          note="MIT-licensed skills that call the hosted BulkPublish API and MCP server to adapt, schedule, and publish posts on 15 social networks; a BulkPublish account is required, and BulkPublish's paid plans, pricing, and terms apply.",
          tags=("social-media", "marketing", "mcp", "api")),
 
+    Tool("Health Vietnam Agent Skills & Remote MCP", "Health Vietnam", Category.platform_skills,
+         "https://github.com/healthvietnam/healthvietnam.com", True, "CC-BY-4.0",
+         note="Five CC-BY-4.0 SKILL.md clinical and nutrition packages paired with a zero-auth, read-only Remote MCP endpoint (https://healthvietnam.com/mcp) and 16 core browser-private calculators for non-diagnostic health literacy.",
+         tags=("health", "clinical", "nutrition", "mcp", "skill.md")),
+
     # --- Skill / agent marketplaces ---
     Tool("Poe", "Quora", Category.marketplace,
          "https://poe.com", False, "Proprietary",
