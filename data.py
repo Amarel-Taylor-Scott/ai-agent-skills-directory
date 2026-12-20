@@ -102,6 +102,12 @@ TOOLS: list[Tool] = [
          note="MIT-licensed skills that call the hosted BulkPublish API and MCP server to adapt, schedule, and publish posts on 15 social networks; a BulkPublish account is required, and BulkPublish's paid plans, pricing, and terms apply.",
          tags=("social-media", "marketing", "mcp", "api")),
 
+    Tool("Teleion Org Brain (Grok Bot & MCP Skill)", "Teleion Labs", Category.platform_skills,
+         "https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit/tree/main/plugins/teleion-org-brain",
+         True, "MIT",
+         note="Free Remote OAuth 2.1 MCP Org Brain skill (SKILL.md + .mcp.json + 9 tools) for Grok Bot, Cursor, Claude Code, Codex, and Muse. Live endpoint: https://app.teleionlabs.com/mcp/v1.",
+         tags=("mcp", "grok-bot", "org-brain", "skills", "oauth")),
+
     # --- Skill / agent marketplaces ---
     Tool("Poe", "Quora", Category.marketplace,
          "https://poe.com", False, "Proprietary",
