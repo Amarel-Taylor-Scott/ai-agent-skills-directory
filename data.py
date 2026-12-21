@@ -1,7 +1,7 @@
-"""AI Agent Skills & Extensions Directory — curated registry.
+"""AI Agent Skills & Extensions Directory - curated registry.
 
 A catalog of the **skill / extension ecosystems** that extend what an AI agent or
-assistant can *do* — the open protocols for wiring up tools/skills, the platform
+assistant can *do*: the open protocols for wiring up tools/skills, the platform
 "skill systems" (custom assistants + actions) from the major AI providers, and
 the marketplaces where skills/agents are shared.
 
@@ -9,7 +9,7 @@ This is distinct from a list of individual tools/libraries (see "agent tools")
 or code SDKs (see "agent frameworks"): here we catalog the *systems, protocols,
 and marketplaces* themselves. Each entry records: name, org, category, whether it
 is open source, its license (or "Proprietary"), a short note, and a canonical
-link. This space is new and fast-moving — uncertain entries/URLs are omitted.
+link. This space is new and fast-moving; uncertain entries/URLs are omitted.
 """
 
 from __future__ import annotations
@@ -45,7 +45,7 @@ class Tool:
 
 
 # ---------------------------------------------------------------------------
-# Registry — curated, public agent-skill systems/protocols/marketplaces.
+# Registry - curated, public agent-skill systems/protocols/marketplaces.
 # Curated conservatively; uncertain entries/URLs omitted.
 # ---------------------------------------------------------------------------
 TOOLS: list[Tool] = [
@@ -62,6 +62,10 @@ TOOLS: list[Tool] = [
          "https://modelcontextprotocol.io", True, "MIT",
          note="Open standard for connecting agents to tools, data sources, and skills.",
          tags=("protocol", "open", "popular")),
+    Tool("skill-meta-linter", "Amarel-Taylor-Scott", Category.skill_protocol,
+         "https://github.com/Amarel-Taylor-Scott/skill-meta-linter", True, "MIT",
+         note="Pure-stdlib static linter for SKILL.md packs, 40-char commit-SHA GitHub/Action refs, license parity, manifest checks, and token budgets (JSON + SARIF 2.1.0).",
+         tags=("skill.md", "linter", "sarif", "static-analysis", "stdlib")),
 
     # --- Platform skill systems ---
     Tool("Gemini CLI extensions", "Google", Category.platform_skills,
@@ -97,16 +101,26 @@ TOOLS: list[Tool] = [
          note="Platform for building agents with reusable actions/skills.",
          tags=("enterprise", "actions")),
     Tool("BulkPublish Social Media Content Skills", "BulkPublish", Category.platform_skills,
-         "https://github.com/azeemkafridi/bulkpublish-api/tree/main/skills/social-media-content-skills",
+         "https://github.com/azeemkafridi/bulkpublish-api/tree/6211d91bbf42ff5a9ea41648458a6a4cae430263/skills/social-media-content-skills",
          True, "MIT",
          note="MIT-licensed skills that call the hosted BulkPublish API and MCP server to adapt, schedule, and publish posts on 15 social networks; a BulkPublish account is required, and BulkPublish's paid plans, pricing, and terms apply.",
          tags=("social-media", "marketing", "mcp", "api")),
 
     Tool("Teleion Org Brain (Grok Bot & MCP Skill)", "Teleion Labs", Category.platform_skills,
-         "https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit/tree/main/plugins/teleion-org-brain",
+         "https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit/tree/abc13ecd4bc15bb8a058d91013931ffbbe8bbbcb/plugins/teleion-org-brain",
          True, "MIT",
          note="Free Remote OAuth 2.1 MCP Org Brain skill (SKILL.md + .mcp.json + 9 tools) for Grok Bot, Cursor, Claude Code, Codex, and Muse. Live endpoint: https://app.teleionlabs.com/mcp/v1.",
          tags=("mcp", "grok-bot", "org-brain", "skills", "oauth")),
+    Tool("org-brain-generator", "Teleion Labs", Category.platform_skills,
+         "https://github.com/Amarel-Taylor-Scott/org-brain-generator",
+         True, "MIT",
+         note="v0.8.0 pure-stdlib Multi-Silo Analog 0-100 Org Brain SKILL.md + STDIO/HTTP /mcp/v1 MCP server with 384-d hybrid vector + FTS5 BM25 RRF retrieval calibrated at 70% (70/100) Default Usable Confidence.",
+         tags=("org-brain", "mcp", "skill.md", "hybrid-vector", "analog-confidence")),
+    Tool("startup-credits-and-application-skills", "Amarel-Taylor-Scott", Category.platform_skills,
+         "https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills",
+         True, "MIT",
+         note="Reusable SKILL.md workflow packs for startup credits discovery, cited application packets, free-tier tracking, and SCD2 deadline ledgers.",
+         tags=("skill.md", "startup-credits", "grants", "playbooks")),
 
     # --- Skill / agent marketplaces ---
     Tool("Poe", "Quora", Category.marketplace,
@@ -115,6 +129,6 @@ TOOLS: list[Tool] = [
          tags=("bots", "marketplace")),
     Tool("Alexa Skills", "Amazon", Category.marketplace,
          "https://developer.amazon.com/alexa/alexa-skills-kit", False, "Proprietary",
-         note="Voice-assistant skills — the foundational consumer 'skills' ecosystem.",
+         note="Voice-assistant skills: the foundational consumer 'skills' ecosystem.",
          tags=("voice", "skills-kit")),
 ]

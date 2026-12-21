@@ -28,7 +28,7 @@ Use the [searchable repository index](design-motion.csv) to find an agent skill 
 | A transcript or picture-locked edit | A handoff to an editor or distributor | [StoryToolkitAI](https://github.com/octimot/StoryToolkitAI/blob/91ab42b11f509aa84bb3801a5a1ba31cf5cf74cb/README.md) builds a paper edit from transcript excerpts. [OpenTimelineIO](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/f101411e11968d3255488f4aaccf041d965a2148/README.md) exchanges edit decisions and media references. [Netflix Photon](https://github.com/Netflix/photon/blob/76d6762737026a98bae6d73c01a4a5e7a53bf4a1/README.md) validates IMF delivery files. |
 
 
-### New discoveries — November 30, 2026
+### New discoveries - November 30, 2026
 
 | Creative task | Where to start | What to try |
 | --- | --- | --- |
@@ -61,7 +61,7 @@ Three proposal packs describe artifacts you can keep between production steps.
 
 These are workflow templates. The skill or tool you choose determines how you generate and render the media.
 
-### New discoveries — December 1, 2026
+### New discoveries - December 1, 2026
 
 | Creative task | Where to start | What to try |
 | --- | --- | --- |

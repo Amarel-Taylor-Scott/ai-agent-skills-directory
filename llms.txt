@@ -1,0 +1,17 @@
+# AI Agent Skills & Extensions Directory
+
+> Curated, pure-stdlib Python registry and CLI cataloging AI agent skill protocols (`SKILL.md`, MCP, A2A), platform skill systems, skill marketplaces, and companion creative skill resources.
+
+## Core Documentation & Specs
+
+- [README.md](README.md): Auto-generated directory overview, category tables, quick-start CLI commands, and Multi-Silo Analog `0-100` Org Brain ecosystem links.
+- [SKILL.md](SKILL.md): Agent skill instructions, deterministic CLI workflows, and continuous `0-100%` analog confidence calibration (`70%` Default Usable Confidence).
+- [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Prior-art acknowledgments for open skill protocols, upstream platform owners, and clean-room MIT stdlib implementation notes.
+- [LICENSE](LICENSE): MIT license governing the repository code and curated catalog structure.
+
+## Source Modules & Companion Catalogs
+
+- [data.py](data.py): Typed `Category` enum and `Tool` dataclass registry entries.
+- [main.py](main.py): Zero-dependency `skill-dir` CLI (`list`, `search`, `categories`, `stats`, `export`, `resources`, `sources`, `generate`).
+- [report.py](report.py): Deterministic `README.md` Markdown generator.
+- [resources/design-motion.md](resources/design-motion.md): Revision-pinned guide to creative design and motion skills and tools.

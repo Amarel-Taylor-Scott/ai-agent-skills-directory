@@ -10,7 +10,7 @@ import main as cli
 
 
 def test_registry_nonempty():
-    # New, fast-moving space — curated conservatively for accuracy, not padded.
+    # New, fast-moving space - curated conservatively for accuracy, not padded.
     assert len(data.TOOLS) >= 7
 
 

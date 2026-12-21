@@ -1,4 +1,4 @@
-"""AI Agent Skills & Extensions Directory — CLI.
+"""AI Agent Skills & Extensions Directory - CLI.
 
 Search, filter, and export a curated registry of agent skill systems/protocols/
 marketplaces, and regenerate the README from it.
