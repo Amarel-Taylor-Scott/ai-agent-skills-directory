@@ -49,10 +49,10 @@ The [creative discovery guide](resources/creative-discovery.md) covers places to
 | [Microsoft Copilot Studio](https://copilotstudio.microsoft.com) | Microsoft | 🔒 Proprietary | Proprietary | Build custom copilots/agents with skills, topics, and connectors. |
 | [OpenAI GPTs & GPT Store](https://chatgpt.com/gpts) | OpenAI | 🔒 Proprietary | Proprietary | Custom GPTs (assistants + actions) built and shared via the GPT Store. |
 | [OpenCode skills](https://opencode.ai/docs/skills/) | Anomaly | 🟢 OSS | MIT | Discovers SKILL.md instructions in project and user directories and loads them on demand. |
-| [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) | Teleion Labs | 🟢 OSS | MIT | v0.8.0 pure-stdlib Multi-Silo Analog 0-100 Org Brain SKILL.md + STDIO/HTTP /mcp/v1 MCP server with 384-d hybrid vector + FTS5 BM25 RRF retrieval calibrated at 70% (70/100) Default Usable Confidence. |
+| [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator) | Teleion Labs | 🟢 OSS | MIT | Builds an Org Brain workspace on your own machine, with a SKILL.md and its own MCP server (stdio and HTTP). |
 | [Salesforce Agentforce](https://www.salesforce.com/agentforce/) | Salesforce | 🔒 Proprietary | Proprietary | Platform for building agents with reusable actions/skills. |
 | [startup-credits-and-application-skills](https://github.com/Amarel-Taylor-Scott/startup-credits-and-application-skills) | Amarel-Taylor-Scott | 🟢 OSS | MIT | Reusable SKILL.md workflow packs for startup credits discovery, cited application packets, free-tier tracking, and SCD2 deadline ledgers. |
-| [Teleion Org Brain (Grok Bot & MCP Skill)](https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit/tree/abc13ecd4bc15bb8a058d91013931ffbbe8bbbcb/plugins/teleion-org-brain) | Teleion Labs | 🟢 OSS | MIT | Free Remote OAuth 2.1 MCP Org Brain skill (SKILL.md + .mcp.json + 9 tools) for Grok Bot, Cursor, Claude Code, Codex, and Muse. Live endpoint: https://app.teleionlabs.com/mcp/v1. |
+| [Teleion Org Brain](https://github.com/Amarel-Taylor-Scott/medallion-org-brain-kit/tree/d3647c9566618c9593268f371a9f0f9ec5ae2805/plugins/teleion-org-brain) | Teleion Labs | 🟢 OSS | MIT | MIT-licensed skill and connection for a Teleion Org Brain, a combined graph and vector database that supercharges your bots and agents. It needs an Org Brain, $49 a month. |
 
 ### Skill & Tool Protocols (4)
 
@@ -78,15 +78,12 @@ The [creative discovery guide](resources/creative-discovery.md) covers places to
 
 Add or correct an entry in [`data.py`](data.py), run `python main.py generate`, and open a PR. See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). Catalog skill *systems/protocols/marketplaces* (not individual tools); link the canonical page; omit anything you can't verify.
 
-## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem
+## Related tools and the Teleion Org Brain
 
-Combine skill discovery with continuous `0-100%` analog confidence scoring, epistemic contention tracking, and **`70%` (`70/100`) Default Usable Confidence** calibration across multi-silo agent skills and MCP servers:
-
-- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)**: MIT pure-stdlib `384-d` Hybrid Vector + SQLite FTS5 BM25 RRF Multi-Silo Analog `0-100` Org Brain + STDIO/HTTP `/mcp/v1` MCP server (`70%` Default Usable Confidence). <!-- sml:allow=SML-DUP-001:ecosystem footer references catalogued open-core engine -->
-- **[Interactive GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/)**: Zero-install browser playground exploring continuous `0-100%` analog confidence bands.
-- **[Teleion Labs GitHub Org Brain Reference](https://teleionlabs.com/examples/github-org-brain)**: Live multi-silo repository knowledge graph with continuous confidence calibration.
-- **[0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader)**: Score policy, architecture, and agent skill documents across continuous `0-100%` analog confidence levels (`70%` / `70/100` Default Usable Confidence) and surface cross-silo epistemic contention.
-- **[Hosted Multi-Workspace Org Brain Vaults](https://teleionlabs.com/pricing)**: Free Sandbox + Pro/Team/Agency vaults with managed OAuth 2.1 MCP endpoints.
+- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)**: Builds an Org Brain workspace on your own machine. Open source, MIT License. <!-- sml:allow=SML-DUP-001:ecosystem footer references catalogued open-core engine -->
+- **[Teleion Org Brain](https://teleionlabs.com/brain)**: A combined graph and vector database that supercharges your bots and agents. $49 a month, customer support, 30-day refund, no questions asked.
+- **[Contradiction check](https://teleionlabs.com/grader)**: Reads a text and shows where it says two different things.
+- **[Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/)**: Small tools that run in your browser and upload nothing.
 
 ## License
 

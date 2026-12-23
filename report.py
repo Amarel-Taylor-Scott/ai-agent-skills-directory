@@ -103,26 +103,11 @@ def generate() -> str:
                "marketplaces* (not individual tools); link the canonical page; omit anything you "
                "can't verify.\n")
 
-    out.append("## Multi-Silo Analog 0-100 Org Brain Pipeline & Ecosystem\n")
-    out.append("Combine skill discovery with continuous `0-100%` analog confidence scoring, "
-               "epistemic contention tracking, and **`70%` (`70/100`) Default Usable Confidence** "
-               "calibration across multi-silo agent skills and MCP servers:\n")
-    out.append("- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)**: "
-               "MIT pure-stdlib `384-d` Hybrid Vector + SQLite FTS5 BM25 RRF Multi-Silo Analog `0-100` "
-               "Org Brain + STDIO/HTTP `/mcp/v1` MCP server (`70%` Default Usable Confidence). "
-               "<!-- sml:allow=SML-DUP-001:ecosystem footer references catalogued open-core engine -->")
-    out.append("- **[Interactive GitHub Portfolio Org Brain Playground]"
-               "(https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/)**: "
-               "Zero-install browser playground exploring continuous `0-100%` analog confidence bands.")
-    out.append("- **[Teleion Labs GitHub Org Brain Reference]"
-               "(https://teleionlabs.com/examples/github-org-brain)**: "
-               "Live multi-silo repository knowledge graph with continuous confidence calibration.")
-    out.append("- **[0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader)**: "
-               "Score policy, architecture, and agent skill documents across continuous `0-100%` "
-               "analog confidence levels (`70%` / `70/100` Default Usable Confidence) and surface "
-               "cross-silo epistemic contention.")
-    out.append("- **[Hosted Multi-Workspace Org Brain Vaults](https://teleionlabs.com/pricing)**: "
-               "Free Sandbox + Pro/Team/Agency vaults with managed OAuth 2.1 MCP endpoints.\n")
+    out.append("## Related tools and the Teleion Org Brain\n")
+    out.append("- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)**: Builds an Org Brain workspace on your own machine. Open source, MIT License. <!-- sml:allow=SML-DUP-001:ecosystem footer references catalogued open-core engine -->")
+    out.append("- **[Teleion Org Brain](https://teleionlabs.com/brain)**: A combined graph and vector database that supercharges your bots and agents. $49 a month, customer support, 30-day refund, no questions asked.")
+    out.append("- **[Contradiction check](https://teleionlabs.com/grader)**: Reads a text and shows where it says two different things.")
+    out.append("- **[Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/)**: Small tools that run in your browser and upload nothing.\n")
 
     out.append("## License\n")
     out.append("[MIT](LICENSE) © Amarel Taylor Scott. Catalog metadata only; each platform's own "

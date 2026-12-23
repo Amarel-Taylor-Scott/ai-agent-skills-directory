@@ -37,21 +37,20 @@ python3 main.py generate
 PYTHONPATH=. python3 -m pytest -q
 ```
 
-## Continuous 0-100% Analog Confidence Calibration
+## How far to trust an entry
 
-When ingesting external `SKILL.md` packs, MCP servers, or discovery feeds into a Multi-Silo Analog `0-100` Org Brain, evaluate evidence along a continuous `0-100%` analog confidence spectrum anchored at **`70%` (`70/100`) Default Usable Confidence**:
+Give each outside skill, server or list a level from 0 to 100 before you use it. From 70 up it can be used:
 
-| Confidence Band | Epistemic Signal Interpretation | Operational Guidance |
+| Level | What it means | What to do |
 | --- | --- | --- |
-| `0-39%` | Exploratory Hypothesis | Unverified external listing or mutable branch reference; isolate in staging until commit-SHA and license checks complete. |
-| `40-69%` | Emerging Consensus | Partial provenance or single-silo observation; surface epistemic contention notes alongside alternative protocols. |
-| `70-89%` | Operational Consensus (`70%` Default Usable Confidence) | Commit-SHA pinned, SPDX-verified, and linted (`skill-meta-linter`) skill ecosystem suitable for daily agent retrieval. |
-| `90-100%` | Institutionalized Signal | Multi-silo corroborated standard or first-party production MCP endpoint with reproducible automated test coverage. |
+| 0 to 39 | A listing nobody checked, or a link to a moving branch | Keep it apart until the commit and the license are checked. |
+| 40 to 69 | Its origin is known in part, or only one source speaks for it | Say so, and name an alternative. |
+| 70 to 89 | Pinned to a commit, license checked, linted with `skill-meta-linter` | Use it. |
+| 90 to 100 | An open standard, or the maker's own server with tests anybody can repeat | Use it first. |
 
-## Ecosystem References
+## Related tools and the Teleion Org Brain
 
-- Open-core Multi-Silo Analog `0-100` Org Brain engine: [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)
-- Zero-install browser exploration: [GitHub Portfolio Org Brain Playground](https://amarel-taylor-scott.github.io/playgrounds/github-portfolio-org-brain/)
-- Live multi-silo reference graph: [Teleion Labs GitHub Org Brain](https://teleionlabs.com/examples/github-org-brain)
-- Document confidence and contention scoring: [0-100 Analog Confidence & Contention Grader](https://teleionlabs.com/grader)
-- Managed workspaces: [Free Sandbox + Pro/Team/Agency vaults](https://teleionlabs.com/pricing)
+- [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): Builds an Org Brain workspace on your own machine. Open source, MIT License.
+- [Teleion Org Brain](https://teleionlabs.com/brain): A combined graph and vector database that supercharges your bots and agents. $49 a month, customer support, 30-day refund, no questions asked.
+- [Contradiction check](https://teleionlabs.com/grader): Reads a text and shows where it says two different things.
+- [Playgrounds](https://amarel-taylor-scott.github.io/playgrounds/): Small tools that run in your browser and upload nothing.

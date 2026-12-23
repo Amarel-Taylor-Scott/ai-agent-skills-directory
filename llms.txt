@@ -4,7 +4,7 @@
 
 ## Core Documentation & Specs
 
-- [README.md](README.md): Auto-generated directory overview, category tables, quick-start CLI commands, and Multi-Silo Analog `0-100` Org Brain ecosystem links.
+- [README.md](README.md): Auto-generated directory overview, category tables, quick-start CLI commands, and related tools.
 - [SKILL.md](SKILL.md): Agent skill instructions, deterministic CLI workflows, and continuous `0-100%` analog confidence calibration (`70%` Default Usable Confidence).
 - [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md): Prior-art acknowledgments for open skill protocols, upstream platform owners, and clean-room MIT stdlib implementation notes.
 - [LICENSE](LICENSE): MIT license governing the repository code and curated catalog structure.
